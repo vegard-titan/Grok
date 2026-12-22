@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0f172a;
+  --navy-2: #1e293b;
+  --amber: #f59e0b;
+  --amber-2: #d97706;
+  --paper: #f8fafc;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #e2e8f0;
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-navy-2: var(--navy-2);
+  --color-amber: var(--amber);
+  --color-paper: var(--paper);
+  --font-sans: var(--font-source);
+  --font-display: var(--font-barlow);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-source), "Segoe UI", sans-serif;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-barlow), "Arial Narrow", sans-serif;
+  letter-spacing: 0.01em;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+.container-site {
+  width: min(1120px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.btn-amber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--amber);
+  color: #0f172a;
+  font-weight: 700;
+  border-radius: 0.4rem;
+  padding: 0.8rem 1.15rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.btn-amber:hover {
+  background: #fbbf24;
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: white;
+  font-weight: 650;
+  border-radius: 0.4rem;
+  padding: 0.8rem 1.15rem;
+  text-decoration: none;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.spec-table th,
+.spec-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.7rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.spec-table th {
+  width: 34%;
+  color: #334155;
+  font-weight: 650;
+  background: #f8fafc;
+}
+
+.spec-table td.rate,
+.spec-table th.rate {
+  white-space: nowrap;
+}
+
+.prose-site p {
+  color: #334155;
+  line-height: 1.7;
+  margin: 0 0 1rem;
+}
+
+.prose-site ul {
+  margin: 0 0 1rem 1.1rem;
+  color: #334155;
+  line-height: 1.65;
+}
+
+.prose-site li {
+  margin-bottom: 0.35rem;
+}
