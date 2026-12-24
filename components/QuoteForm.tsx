@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useMemo, useRef, useState } from "react";
+import { trackGenerateLead } from "@/components/SiteAnalytics";
 import {
   CAPACITY_OPTIONS,
   DURATION_OPTIONS,
@@ -49,6 +50,7 @@ export function QuoteForm({
         throw new Error(data.error || "Unable to submit the request.");
       }
       form.reset();
+      trackGenerateLead(sourcePage);
       setStatus("success");
       setMessage(
         "Request received. A dispatcher will review the equipment, site, and date and follow up with availability.",

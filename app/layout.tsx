@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Barlow_Condensed, Source_Sans_3 } from "next/font/google";
 import { JsonLd } from "@/components/JsonLd";
+import { SiteAnalytics } from "@/components/SiteAnalytics";
 import { SiteChrome } from "@/components/SiteChrome";
 import { localBusinessJsonLd } from "@/lib/seo";
 import { SITE } from "@/lib/site";
@@ -43,6 +44,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col bg-[#F8FAFC] text-slate-900">
         <JsonLd data={localBusinessJsonLd(phone)} />
         <SiteChrome phone={phone}>{children}</SiteChrome>
+        <SiteAnalytics />
       </body>
     </html>
   );
