@@ -28,7 +28,9 @@ export type EquipmentItem = {
 export type LocationItem = {
   slug: string;
   name: string;
+  h1?: string;
   title: string;
+  absoluteTitle?: boolean;
   description: string;
   summary: string;
   corridors: string[];
@@ -41,7 +43,9 @@ export type LocationItem = {
 export type IndustryItem = {
   slug: string;
   name: string;
+  h1?: string;
   title: string;
+  absoluteTitle?: boolean;
   description: string;
   summary: string;
   sections: ContentSection[];

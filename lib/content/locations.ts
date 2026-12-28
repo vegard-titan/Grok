@@ -189,11 +189,13 @@ export const LOCATIONS: LocationItem[] = [
   {
     slug: "harlingen-valley-international-logistics",
     name: "Harlingen & Valley International Logistics Hub",
+    h1: "Forklift Rental in Harlingen, TX | Valley International Logistics",
     title: "Forklift Rental Harlingen TX | Valley International Logistics",
+    absoluteTitle: true,
     description:
       "Commercial forklift and warehouse equipment rental for Harlingen, Valley International Airport logistics, and I-69E distribution buildings. Dock-to-rack and air-cargo support.",
     summary:
-      "Harlingen is the Valley's inland logistics hinge: airport cargo, I-69E distribution, and warehouse buildings that feed both Brownsville and the upper Valley.",
+      "Rent commercial forklifts for Harlingen warehouses, Valley International Airport cargo buildings, and I-69E distribution sites. Daily, weekly, and monthly trucks are delivered from the Brownsville and Valley fleet for dock-to-rack, air-cargo, and cold-storage work.",
     corridors: ["I-69E / US 77", "Valley International Airport area", "Harlingen industrial parks"],
     typicalWork: [
       "Airport-adjacent cargo handling",
@@ -203,9 +205,9 @@ export const LOCATIONS: LocationItem[] = [
     ],
     sections: [
       {
-        heading: "Harlingen as a Valley logistics hub",
+        heading: "Forklift rentals for Harlingen warehouses and logistics sites",
         paragraphs: [
-          "Harlingen sits on I-69E with Valley International Airport and a concentration of distribution, cold storage, and industrial buildings. Freight that enters through Brownsville or the bridges often consolidates here before moving north. Forklift rentals follow that pattern: dock-to-rack warehouse trucks, reach equipment in high-bay buildings, and pallet jacks on busy airport-adjacent docks.",
+          "Harlingen warehouses, Valley International Airport cargo buildings, and I-69E distribution sites rent dock-to-rack warehouse trucks, reach equipment for high-bay buildings, and pallet jacks for busy airport-adjacent docks. Freight that enters through Brownsville or the bridges often consolidates here before moving north, so rental demand follows the same dock schedule.",
           "Airport and cargo facilities may have security rules similar to port tenants, even when the freight is domestic. Include the facility name and any escort requirement.",
         ],
       },
@@ -219,7 +221,7 @@ export const LOCATIONS: LocationItem[] = [
       {
         heading: "Coverage between Harlingen and Brownsville",
         paragraphs: [
-          "This desk covers Harlingen as part of the Brownsville and Rio Grande Valley industrial corridor. If your operation runs buildings in both cities, list both delivery addresses. A truck that starts in Brownsville and moves to Harlingen mid-rental needs that transfer planned, not improvised.",
+          "This desk delivers Harlingen rentals from the same Brownsville and Valley fleet used for [Brownsville forklift rental](/). If your operation runs buildings in both cities, list both delivery addresses. A truck that starts in Brownsville and moves to Harlingen mid-rental needs that transfer planned, not improvised.",
         ],
       },
     ],

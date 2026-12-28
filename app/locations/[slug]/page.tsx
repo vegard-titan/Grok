@@ -4,6 +4,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteBand } from "@/components/QuoteBand";
+import { RichParagraph } from "@/components/RichParagraph";
 import { LOCATIONS, getEquipment, getLocation } from "@/lib/content";
 import { breadcrumbJsonLd, faqJsonLd, pageMetadata, serviceJsonLd } from "@/lib/seo";
 
@@ -25,6 +26,7 @@ export async function generateMetadata({
     title: item.title,
     description: item.description,
     path: `/locations/${item.slug}`,
+    absoluteTitle: item.absoluteTitle,
   });
 }
 
@@ -61,7 +63,7 @@ export default async function LocationPage({
           { name: item.name },
         ]}
       />
-      <h1 className="mt-4 font-display text-4xl font-bold md:text-5xl">{item.name}</h1>
+      <h1 className="mt-4 font-display text-4xl font-bold md:text-5xl">{item.h1 ?? item.name}</h1>
       <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-600">{item.summary}</p>
       <div className="mt-6 grid gap-4 md:grid-cols-2">
         <div className="card p-5">
@@ -86,7 +88,7 @@ export default async function LocationPage({
           <section key={section.heading} className="mb-8">
             <h2 className="font-display text-3xl font-bold text-slate-900">{section.heading}</h2>
             {section.paragraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
+              <RichParagraph key={paragraph} text={paragraph} />
             ))}
             {section.bullets ? (
               <ul>
