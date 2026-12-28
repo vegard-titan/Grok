@@ -114,16 +114,18 @@ export const INDUSTRIES: IndustryItem[] = [
   {
     slug: "cross-border-warehousing-cold-storage",
     name: "Cross-Border Warehousing & Cold Storage / Produce Logistics",
+    h1: "Warehouse & Cold Storage Forklift Rental for Cross-Border and Produce Logistics",
     title: "Warehouse & Cold Storage Forklift Rental | Brownsville & the Valley",
+    absoluteTitle: true,
     description:
       "Electric forklift, reach truck, and pallet jack rental for Brownsville cross-border warehouses, cold storage, and Rio Grande Valley produce logistics. Indoor equipment matched to aisle and temperature.",
     summary:
-      "Cross-border warehouses and Valley cold rooms need indoor machines, chargers, and sometimes cold-storage packages. Surge weeks are won or lost on dock throughput.",
+      "Rent electric forklifts, reach trucks, and pallet jacks for Brownsville cross-border warehouses and Valley cold rooms. Indoor equipment is matched to aisle width, dock height, and room temperature so surge weeks stay on schedule.",
     sections: [
       {
         heading: "Cross-border warehouses run on dock time",
         paragraphs: [
-          "Brownsville and lower-Valley warehouses that support cross-border freight live on trailer turns. A missing forklift or pallet jack shows up as dwell, not as a maintenance ticket. Rentals here are usually 5,000 lb counterbalance trucks, electric pallet jacks, and, in high-bay buildings, reach trucks.",
+          "Brownsville and lower-Valley warehouses that support cross-border freight live on trailer turns. A missing forklift or pallet jack shows up as dwell, not as a maintenance ticket. For fleet classes, rates, and same-day requests, start with [Brownsville forklift rental](/). Rentals here are usually 5,000 lb counterbalance trucks, electric pallet jacks, and, in high-bay buildings, reach trucks.",
           "If the building was designed for narrow aisles, do not substitute a sit-down counterbalance truck without measuring. If the building is a conventional dock-to-rack layout, a counterbalance truck with a side shifter is the faster rental.",
         ],
       },

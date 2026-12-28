@@ -7,6 +7,7 @@ type PageMeta = {
   description: string;
   path: string;
   ogType?: "website" | "article";
+  absoluteTitle?: boolean;
 };
 
 export function pageMetadata({
@@ -14,9 +15,11 @@ export function pageMetadata({
   description,
   path,
   ogType = "website",
+  absoluteTitle = false,
 }: PageMeta): Metadata {
   const url = absoluteUrl(path);
-  const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
+  const fullTitle =
+    absoluteTitle || title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
 
   return {
     title: { absolute: fullTitle },
